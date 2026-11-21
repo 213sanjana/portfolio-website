@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sanjana Gurav — Robotics Portfolio</title>
+  <meta name="description" content="Portfolio of Sanjana Gurav, an AI and Data Science engineer building toward robotics, ROS 2, and autonomous machines.">
+  <meta name="theme-color" content="#f7f8fa">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314161c'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%232d6bff'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%232d6bff' stroke-opacity='0.55'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#home">Skip to content</a>
+
+  <header>
+    <nav>
+      <a class="logo" href="#home"><span class="logo-mark"></span>Sanjana Gurav</a>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+      </div>
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to dark blue theme">Dark blue</button>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow-coord"><span class="dash"></span>x:0.0 y:0.0 θ:0°</div>
+          <h1 class="hi">Hi, I'm Sanjana.</h1>
+          <h2 class="headline">Building Intelligent Robots That Move, Sense &amp; Think.</h2>
+          <div class="role-line">AI &amp; Data Science Engineer<span class="sep">/</span>Aspiring Robotics Engineer<span class="sep">/</span>ROS 2<span class="sep">/</span>Autonomous Mobile Robots<span class="sep">/</span>AI</div>
+          <p class="intro">I am a Computer Science (AI &amp; Data Science) engineer passionate about robotics, autonomous systems, and intelligent machines. I enjoy working at the intersection of software, embedded systems, AI, and robotics to build systems that interact with the real world.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn-primary">Explore My Work</a>
+          </div>
+          <div class="social-row">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub — add link">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.1c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .3.21.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn — add link">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+            </a>
+            <a href="mailto:sanjana@example.com" aria-label="Email" title="Email — update address">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="1.5"/><path d="M3 6l9 7 9-7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-scan">
+          <div class="scan-bar">
+            <span>TF: [base_link → odom]</span>
+            <span class="scan-live">ACTIVE SCAN</span>
+          </div>
+          <canvas id="robotCanvas" title="Click the map to send the robot to a point"></canvas>
+          <div class="scan-bar scan-foot">
+            <span id="poseReadout">POSE: (X: 1.24m, Y: 0.88m, θ: 42°)</span>
+            <span>ROS2 FOXY / HUMBLE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="about">
+      <div class="wrap">
+        <h2 class="about-title">About</h2>
+        <div class="about-layout">
+          <figure class="about-photo">
+            <!-- Replace images/portrait.svg with your own portrait photo when you have one. -->
+            <img src="images/portrait.svg" width="800" height="1060" alt="Illustrated top view of a mobile robot on a coordinate grid">
+          </figure>
+          <div class="about-copy">
+            <h3 class="about-name">Sanjana Gurav</h3>
+            <p>I am an AI and Data Science engineer preparing for a career in robotics. I completed a B.Tech in Computer Science Engineering (Artificial Intelligence and Data Science) at Padmabhooshan Vasantraodada Patil Institute of Technology, Sangli, Maharashtra, with a CGPA of 7.3.</p>
+            <p>I like starting from the task itself: what the machine has to do, which signals it can trust, and how the software should drive the hardware. I then build the control and the application around that, and check the result on real equipment.</p>
+            <p>My project work includes <a class="text-link" href="#liftassist">LiftAssist</a>, a semi-automated lifting and mobility system with a motorized rack-and-pinion, load and limit sensing, and Firebase monitoring, and an <a class="text-link" href="#amr">autonomous mobile robot</a> using ROS 2, stepper-motor control, ultrasonic sensing, path planning, and RViz. I interned at <a class="text-link" href="#experience">JAGO Motion Technologies Pvt. Ltd.</a> as a full-stack web development intern. Next, I want to pursue a Master's in Robotics in Germany.</p>
+            <div class="award-row">
+              <span class="award-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14.2 7 21l5-2.2L17 21l-1.5-6.8"/></svg>
+              </span>
+              <p><a class="text-link" href="#certifications"><strong>Best Project Award</strong>, COEP i2i Program</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad" id="projects">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-tag"><span class="n">02</span> — Featured Work</div>
+          <h2>Projects</h2>
+          <p class="section-desc">Systems I've designed, built, and tested end to end — from sensors to control to the physical mechanism.</p>
+        </div>
+        <article class="project-card" id="liftassist">
+          <div class="project-media project-media-photo">
+            <img src="images/liftassist-1.jpg" alt="LiftAssist lifting and mobility prototype" loading="lazy">
+          </div>
+          <div class="project-info">
+            <div class="project-cat">Robotics · Automation · Embedded Systems · IoT</div>
+            <h3>LiftAssist</h3>
+            <p class="desc">An affordable semi-automated lifting and mobility solution designed for applications in agriculture, dairy, warehouses, and other material-handling environments.</p>
+            <div class="tag-list">
+              <span class="tag">Rack &amp; pinion mechanism</span><span class="tag">Stepper motor control</span><span class="tag">Raspberry Pi</span>
+              <span class="tag">TB6600 drivers</span><span class="tag">Load cells + HX711</span><span class="tag">Proximity &amp; limit sensors</span>
+              <span class="tag">Mobile app control</span><span class="tag">Firebase monitoring</span><span class="tag">Battery &amp; usage tracking</span>
+            </div>
+            <div class="flow-line">Sensors <span class="arrow">→</span> Raspberry Pi <span class="arrow">→</span> Motor Control <span class="arrow">→</span> Mechanical System <span class="arrow">→</span> Cloud / App</div>
+            <div class="project-actions">
+              <a class="link-btn" href="liftassist.html">View Project</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reverse" id="amr">
+          <div class="project-media">
+            <span class="placeholder-tag">[ Robot photo / ROS 2 viz placeholder ]</span>
+            <svg width="100%" height="100%" viewBox="0 0 300 260" style="max-height:280px;" aria-hidden="true">
+              <circle cx="150" cy="150" r="4" fill="#2D6BFF"/><circle cx="150" cy="150" r="70" fill="none" stroke="#CBD1D9" stroke-dasharray="3 4"/>
+              <line x1="150" y1="150" x2="150" y2="60" stroke="#0EA5B7" stroke-width="1.4"/><line x1="150" y1="150" x2="220" y2="150" stroke="#2D6BFF" stroke-width="1.4"/>
+              <path d="M150 150 L 95 100 A 70 70 0 0 1 150 80 Z" fill="#EAF0FF" opacity="0.7"/>
+              <text x="158" y="64" font-family="JetBrains Mono, monospace" font-size="9" fill="#8A9099">base_link</text>
+              <text x="60" y="220" font-family="JetBrains Mono, monospace" font-size="9" fill="#8A9099">lidar_scan</text>
+            </svg>
+          </div>
+          <div class="project-info">
+            <div class="project-cat">Robotics · ROS 2 · Autonomous Navigation · Embedded Systems</div>
+            <h3>AMR – Autonomous Mobile Robot</h3>
+            <p class="desc">An ongoing robotics project focused on building an autonomous mobile robot capable of sensing its environment, planning a path, and navigating without manual control.</p>
+            <div class="tag-list">
+              <span class="tag">ROS 2</span><span class="tag">Python</span><span class="tag">Raspberry Pi</span><span class="tag">Stepper motors + TB6600</span>
+              <span class="tag">Ultrasonic sensors</span><span class="tag">Sensor integration</span><span class="tag">Path planning</span><span class="tag">Robot simulation</span>
+            </div>
+            <div class="flow-line">Sensors <span class="arrow">→</span> ROS 2 <span class="arrow">→</span> Decision Making <span class="arrow">→</span> Motor Control <span class="arrow">→</span> Robot Motion</div>
+            <div class="project-actions">
+              <a href="#" class="link-btn project-github" aria-label="GitHub repository for Autonomous Mobile Robot" title="GitHub repository"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+              <a class="link-btn" href="amr.html">View Project</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" id="rl-navigation">
+          <div class="project-media">
+            <svg width="100%" height="100%" viewBox="0 0 300 260" style="max-height:280px" role="img" aria-label="Robot navigation concept showing a path around obstacles toward a goal">
+              <path d="M45 55H255V215H45z" fill="none" stroke="#CBD1D9"/>
+              <path d="M95 80h40v55H95zM170 145h45v40h-45z" fill="#EAF0FF" stroke="#CBD1D9"/>
+              <path d="M65 190L80 150L150 150L155 100L225 80" fill="none" stroke="#2D6BFF" stroke-width="2" stroke-dasharray="5 5"/>
+              <circle cx="65" cy="190" r="10" fill="#2D6BFF"/>
+              <circle cx="225" cy="80" r="10" fill="none" stroke="#0EA5B7" stroke-width="2"/>
+              <circle cx="225" cy="80" r="3" fill="#0EA5B7"/>
+            </svg>
+          </div>
+          <div class="project-info">
+            <div class="project-cat">Robotics · Reinforcement Learning · Navigation</div>
+            <h3>Reinforcement Learning-Based Robot Navigation</h3>
+            <p class="desc">Exploring reinforcement learning for robot navigation: learning how to move toward a goal through interaction with an environment.</p>
+            <div class="tag-list"><span class="tag">Reinforcement learning</span><span class="tag">Robot navigation</span><span class="tag">States &amp; actions</span><span class="tag">Reward design</span></div>
+            <div class="flow-line">Environment <span class="arrow">→</span> State <span class="arrow">→</span> Policy <span class="arrow">→</span> Action <span class="arrow">→</span> Reward</div>
+            <div class="project-actions"><a href="https://github.com/213sanjana/Reinforcement-Learning-Based-Robot-Navigation" target="_blank" rel="noopener noreferrer" class="link-btn project-github" aria-label="GitHub repository for Reinforcement Learning-Based Robot Navigation" title="GitHub repository"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a><a class="link-btn" href="rl-navigation.html">View Project</a></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section-pad liftassist-award" id="liftassist-award" aria-labelledby="liftassistAwardTitle">
+      <div class="wrap liftassist-award-grid">
+        <div class="liftassist-award-copy">
+          <span class="liftassist-award-badge"><span aria-hidden="true">★</span> Award-Winning Innovation</span>
+          <h2 id="liftassistAwardTitle"><span class="award-title-main">LiftAssist</span> <span class="award-title-muted">Best Project Award</span> <span class="award-title-script">Ignited Innovators<br>of India</span></h2>
+          <p class="liftassist-award-lead">LiftAssist received the <strong>Best Project Award</strong> at the <strong>i2i Project Competition 2024–25</strong>, hosted by COEP Technological University in association with EATON.</p>
+          <p>Selected among approximately 40 finalist projects from 700 entries, LiftAssist was recognised for its engineering design and integration of mechanical, electrical and control systems into an assistive material-handling solution.</p>
+          <div class="liftassist-award-result">
+            <span class="liftassist-award-seal" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8v6a4 4 0 0 1-8 0V3zM8 5H4v2a4 4 0 0 0 4 4m8-6h4v2a4 4 0 0 1-4 4M12 13v5m-4 3h8m-7-3h6v3"/></svg></span>
+            <div><strong>Best Project · 2024–25</strong><span>IGNITED INNOVATORS OF INDIA | EATON</span>
+              <div class="award-category-tags"><span>Entrepreneurship Category</span><span>National-Level Competition</span></div>
+              <div class="award-main-actions">
+              <button type="button" class="link-btn" data-open-modal="awardModal" aria-haspopup="dialog">View Details</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="liftassist-award-visual">
+          <div class="liftassist-award-certificate">
+            <img src="images/liftassist-3.jpg" alt="LiftAssist team receiving the i2i Best Project Award" loading="lazy">
+          </div>
+          <div class="liftassist-award-stats" aria-label="Competition statistics">
+            <div><strong>700+</strong><span>Entries evaluated</span></div>
+            <div><strong>~40</strong><span>Top Finalist projects</span></div>
+            <div><strong>1</strong><span>Best Project Award received by LiftAssist</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad" id="experience">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-tag"><span class="n">04</span> — Experience</div>
+          <h2>Experience</h2>
+        </div>
+        <div class="exp-card">
+          <span class="exp-duration">Sept 2025 - Aug 2026</span>
+          <div class="exp-rail"></div>
+          <div class="exp-body">
+            <div class="exp-role">Robotics Project Intern</div>
+            <div class="exp-org">JAGO Motion Technologies Pvt. Ltd.</div>
+            <ul class="exp-list">
+              <li>Contributed to an autonomous wheelchair through LiDAR integration, sensor testing, and mechatronic development.</li>
+              <li>Supported mechanism development, motion control, and system integration for a 3D CNC-based machining robot.</li>
+              <li>Assisted with prototype testing and troubleshooting.</li>
+            </ul>
+            <div class="exp-placeholders">
+              <a class="text-link" href="https://jagomotion.com/" target="_blank" rel="noopener noreferrer">jagomotion.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="skills">
+      <div class="wrap">
+        <h2 class="skills-title">Technical Skills</h2>
+        <div class="skills-grid">
+          <article>
+            <h3 class="skill-cat"><span class="skill-dot" aria-hidden="true"></span>Languages</h3>
+            <div class="skill-list">
+              <span>Python</span>
+              <span>JavaScript</span>
+              <span>HTML / CSS</span>
+            </div>
+          </article>
+          <article>
+            <h3 class="skill-cat"><span class="skill-dot" aria-hidden="true"></span>Robotics &amp; Autonomy</h3>
+            <div class="skill-list">
+              <span>ROS 2</span>
+              <span>RViz</span>
+              <span>Motor Control</span>
+              <span>Path Planning</span>
+              <span>Ultrasonic Sensing</span>
+              <span>Autonomous Motion</span>
+            </div>
+          </article>
+          <article>
+            <h3 class="skill-cat"><span class="skill-dot" aria-hidden="true"></span>AI &amp; Data Science</h3>
+            <div class="skill-list">
+              <span>Machine Learning</span>
+              <span>Data Science</span>
+              <span>Data Analysis</span>
+              <span>Intelligent Systems</span>
+            </div>
+          </article>
+          <article>
+            <h3 class="skill-cat"><span class="skill-dot" aria-hidden="true"></span>Software &amp; Cloud</h3>
+            <div class="skill-list">
+              <span>Full-Stack Development</span>
+              <span>Firebase</span>
+              <span>Mobile Apps</span>
+              <span>Cloud Monitoring</span>
+            </div>
+          </article>
+          <article>
+            <h3 class="skill-cat"><span class="skill-dot" aria-hidden="true"></span>Hardware &amp; Sensors</h3>
+            <div class="skill-list">
+              <span>Raspberry Pi</span>
+              <span>Stepper Motors</span>
+              <span>TB6600</span>
+              <span>Load Cells</span>
+              <span>HX711</span>
+              <span>Proximity Sensors</span>
+            </div>
+          </article>
+          <article>
+            <h3 class="skill-cat"><span class="skill-dot" aria-hidden="true"></span>Build &amp; Test</h3>
+            <div class="skill-list">
+              <span>System Integration</span>
+              <span>Hardware Testing</span>
+              <span>Battery Monitoring</span>
+              <span>Limit Sensing</span>
+              <span>Problem Solving</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad" id="education">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-tag"><span class="n">07</span> — Education</div>
+          <h2>Education</h2>
+        </div>
+        <div class="edu-card">
+          <span class="edu-duration">2021 - 2025</span>
+          <h3>B.Tech — Computer Science Engineering (Artificial Intelligence &amp; Data Science)</h3>
+          <div class="edu-inst">Padmabhooshan Vasantraodada Patil Institute of Technology, Sangli, Maharashtra, India</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="dark-band">
+      <section id="certifications">
+        <div class="cert-head">
+          <span>[ 09. Recognition &amp; Certification ]</span>
+          <div class="cert-rule"></div>
+        </div>
+        <div class="cert-grid">
+          <article class="cert-card">
+            <div>
+              <svg class="cert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M7 6H4.5A2.5 2.5 0 0 0 7 10"/><path d="M17 6h2.5A2.5 2.5 0 0 1 17 10"/></svg>
+              <h4>Best Project Award</h4>
+              <p class="cert-kicker">COEP i2i Program</p>
+            </div>
+            <p class="cert-copy">Recognized for innovative engineering design and mechanical-electronic integration.</p>
+          </article>
+          <article class="cert-card">
+            <div>
+              <svg class="cert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.2 13.5 7 21l5-2.5L17 21l-1.2-7.5"/></svg>
+              <h4>Smart India Hackathon</h4>
+              <p class="cert-kicker">Selected for Round 2</p>
+            </div>
+            <p class="cert-copy">Selected at the national level hackathon for scalable automated engineering solutions.</p>
+          </article>
+          <article class="cert-card">
+            <div>
+              <svg class="cert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.2 2.4 2.4 4.6-5"/></svg>
+              <h4>NSS Volunteering</h4>
+              <p class="cert-kicker">Community Service</p>
+            </div>
+            <p class="cert-copy">Demonstrated teamwork and a commitment to social responsibility through community development, cleanliness campaigns, and health awareness initiatives.</p>
+            <p class="cert-kicker">2021-2025</p>
+          </article>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <footer id="contact">
+    <div class="footer-inner">
+      <div>
+        <h3>Sanjana Gurav</h3>
+        <p class="footer-tag">AI &amp; Data Science Engineer · Aspiring Robotics Engineer</p>
+      </div>
+      <div class="footer-social">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+          GitHub
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
+          LinkedIn
+        </a>
+        <a href="mailto:sanjana@example.com">
+          Email
+        </a>
+      </div>
+      <div class="footer-copy">© 2026 Sanjana Gurav</div>
+    </div>
+  </footer>
+
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="mTitle" aria-hidden="true" hidden>
+    <div class="modal-box" id="modalBox" tabindex="-1">
+      <div class="modal-left">
+        <div class="m-left-content">
+        <div class="m-title-row">
+        <h3 id="mTitle"></h3>
+          <a class="m-doc-link" id="mReportLink" href="documents/LiftAssist_Report.pdf" target="_blank" rel="noopener noreferrer" hidden>
+            <span>Project Report</span>
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M8 14h8M8 17h6"/></svg>
+          </a>
+        </div>
+        <p class="m-subtitle" id="mSubtitle"></p>
+        <div class="m-section">
+          <div class="m-label">Overview</div>
+          <div class="m-overview" id="mOverview"></div>
+        </div>
+        <div class="m-details-grid">
+        <div class="m-section">
+          <div class="m-label">Key features</div>
+          <ul class="m-feature-list" id="mFeatures"></ul>
+        </div>
+        <div class="m-section">
+          <div class="m-label">Tech stack</div>
+          <div class="m-tech" id="mTech"></div>
+        </div>
+        </div>
+        <section class="m-development m-section" aria-labelledby="developmentTitle">
+          <div class="m-development-layout">
+          <div class="m-development-copy">
+          <h4 id="developmentTitle">Development Challenges &amp; Experimental Path Following</h4>
+          <p>We experimented with a Raspberry Pi-based control system to manage LiftAssist's vehicle movement and front-wheel steering. The front wheels were connected through a motor-driven rack-and-pinion mechanism, enabling left and right turns. By coordinating steering and forward movement through the Raspberry Pi, we demonstrated basic predefined path following during experimental testing.</p>
+          </div>
+          <div class="m-development-carousel" role="region" aria-roledescription="carousel" aria-label="Development testing media">
+          <div class="m-development-media" id="developmentSlides">
+            <figure><video controls playsinline preload="metadata" poster="images/liftassist-video-thumbnail.jpg" aria-label="LiftAssist prototype demonstration"><source src="Video/liftassist-demo1.mp4" type="video/mp4"></video></figure>
+            <figure><video controls playsinline preload="metadata" aria-label="LiftAssist steering experiment"><source src="Video/liftassist-steering.mp4" type="video/mp4"></video></figure>
+          </div>
+          <div class="m-development-controls">
+            <button type="button" id="developmentPrevious" aria-label="Previous development media">‹</button>
+            <span id="developmentCounter" aria-live="polite">1 / 2</span>
+            <button type="button" id="developmentNext" aria-label="Next development media">›</button>
+          </div>
+          </div>
+          </div>
+        </section>
+        <div class="m-links" id="mLinks"></div>
+        </div>
+          <p class="m-development-outcome"><strong>Final Outcome:</strong> Experimental path following was demonstrated, while the final prototype retained manually controlled movement, gripping, and lifting operations.</p>
+      </div>
+      <div class="modal-right">
+        <button type="button" class="modal-close" id="modalClose" data-close-modal aria-label="Close project details">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+        <div class="m-stage" id="mStage">
+          <span class="m-counter" id="mCounter"></span>
+          <div class="m-stage-inner" id="mStageInner"></div>
+        </div>
+        <div class="m-thumbs" id="mThumbs"></div>
+        <div class="m-award" id="mAward" hidden>
+          <div class="m-label">Award</div>
+          <div class="m-award-body">
+            <div class="m-cert" id="mCert"></div>
+            <div class="m-award-text">
+              <div class="m-award-title" id="mAwardTitle"></div>
+              <div class="m-award-sub" id="mAwardSub"></div>
+              <div class="m-award-links">
+                <a class="m-award-link" id="mCertificateLink" href="documents/i2i_Sanjana_Certificate.pdf" target="_blank" rel="noopener noreferrer">
+                  <span>View Certificate</span>
+                  <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
+                </a>
+                <a class="m-award-link" id="mAwardLink" href="#" target="_blank" rel="noopener noreferrer"></a>
+                <a class="m-award-link" id="mAwardSectionLink" href="#liftassist-award">View award section →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="awardModal" role="dialog" aria-modal="true" aria-labelledby="awardModalTitle" aria-hidden="true" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel award-modal-panel">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close award details">×</button>
+      <div class="award-modal-copy">
+        <span class="liftassist-award-badge">★ Award-Winning Innovation</span>
+        <h3 id="awardModalTitle">Best Project Award</h3>
+        <p class="award-modal-project">LiftAssist · Ignited Innovators of India · Eaton</p>
+        <div class="award-modal-facts">
+          <div><span>Competition</span><strong>i2i Project Competition</strong></div>
+          <div><span>Edition</span><strong>2024 - 2025</strong></div>
+          <div><span>Hosted by</span><strong>COEP Technological University</strong></div>
+          <div><span>In association with</span><strong>Eaton</strong></div>
+          <div><span>Category</span><strong>Entrepreneurship</strong></div>
+          <div><span>Recognition</span><strong>Best Project Award</strong></div>
+        </div>
+        <h4 class="award-detail-heading">The recognition</h4>
+        <p>LiftAssist received the Best Project Award at the i2i National-Level Project Competition 2024–25, hosted by COEP Technological University in association with Eaton.</p>
+        <p>The competition evaluated over 700 project entries across multiple sectors. Following the initial evaluation, approximately 40 projects were shortlisted for the national-level final presentations at the COEP campus. LiftAssist received the Best Project Award, recognising its engineering design and practical approach to assistive material handling.</p>
+        <h4 class="award-detail-heading">About LiftAssist</h4>
+        <p>LiftAssist is an assistive mechatronic system designed to reduce manual effort in lifting and transporting materials such as milk cans and vegetable crates. The prototype combines BLDC motor-powered mobility, an adjustable motorised gripping mechanism and an electric jack-based lifting system to enable convenient material handling in small-scale agricultural and industrial environments.</p>
+        <h4>Our team</h4>
+        <div class="award-team">
+          <div class="award-team-member">
+            <strong>Sanjana Gurav</strong><span class="award-team-lead">Team Lead</span>
+            <p>Project Development · Mechanical Design · Hardware Integration · Software Integration · System Testing</p>
+          </div>
+          <div class="award-team-member">
+            <strong>Prajakta Suryawanshi</strong>
+            <p>Hardware Development · System Integration · Technical Documentation · Project Reporting</p>
+          </div>
+        </div>
+      </div>
+      <div class="award-modal-media">
+        <div id="awardCarousel" class="award-carousel" role="region" aria-roledescription="carousel" aria-label="LiftAssist award images"></div>
+        <div id="awardThumbnails" class="award-thumbnails" aria-label="Award image thumbnails"></div>
+        <div class="award-modal-actions">
+          <button type="button" class="link-btn" id="awardViewProject" aria-haspopup="dialog">View Project</button>
+          <a class="link-btn" href="documents/i2i_Sanjana_Certificate.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+          <a class="text-link" href="https://timesofindia.indiatimes.com/city/pune/homegrown-innovations-shine-in-coeps-i2i-programme-12-finalists-from-rural-colleges-felicated/articleshow/118793647.cms" target="_blank" rel="noopener noreferrer">News coverage ↗</a>
+        </div>
+        <p id="awardCarouselCaption" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1060" fill="none" role="img" aria-label="Top view of a mobile robot on a coordinate grid">
+  <rect width="800" height="1060" fill="#F4F6F8"/>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#E2E5EA" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="1060" fill="url(#grid)"/>
+  <circle cx="400" cy="540" r="250" stroke="#2D6BFF" stroke-opacity="0.16"/>
+  <circle cx="400" cy="540" r="160" stroke="#2D6BFF" stroke-opacity="0.12"/>
+  <path d="M140 920C230 760 300 840 400 730" stroke="#2D6BFF" stroke-width="2" stroke-dasharray="6 7" stroke-opacity="0.8"/>
+  <circle cx="400" cy="730" r="6" fill="#2D6BFF"/>
+  <g>
+    <rect x="286" y="458" width="28" height="84" rx="8" fill="#C5CCD6"/>
+    <rect x="486" y="458" width="28" height="84" rx="8" fill="#C5CCD6"/>
+    <rect x="286" y="586" width="28" height="84" rx="8" fill="#C5CCD6"/>
+    <rect x="486" y="586" width="28" height="84" rx="8" fill="#C5CCD6"/>
+    <rect x="318" y="430" width="164" height="270" rx="40" fill="#14161C"/>
+    <path d="M400 448L418 474H382Z" fill="#2D6BFF"/>
+    <circle cx="400" cy="540" r="46" stroke="#7DD3E0" stroke-width="2"/>
+    <path d="M400 506V574M366 540H434" stroke="#7DD3E0" stroke-width="1.4" stroke-opacity="0.9"/>
+    <circle cx="400" cy="540" r="6" fill="#2D6BFF"/>
+    <circle cx="438" cy="508" r="3" fill="#22D3EE"/>
+    <circle cx="362" cy="572" r="3" fill="#22D3EE"/>
+    <circle cx="446" cy="566" r="2.5" fill="#22D3EE" fill-opacity="0.8"/>
+  </g>
+  <text x="48" y="72" fill="#8A9099" font-family="JetBrains Mono, ui-monospace, monospace" font-size="18">map_frame</text>
+  <text x="48" y="1010" fill="#8A9099" font-family="JetBrains Mono, ui-monospace, monospace" font-size="16">base_link</text>
+  <text x="640" y="1010" fill="#2D6BFF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="16" text-anchor="end">scan</text>
+</svg>
