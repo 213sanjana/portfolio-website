@@ -1,0 +1,55 @@
+{
+  "python": {
+    "source": "https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg"
+  },
+  "esp32": {
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/espressif.svg"
+  },
+  "git": {
+    "source": "https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg"
+  },
+  "github": {
+    "source": "https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg"
+  },
+  "vscode": {
+    "source": "https://github.com/devicons/devicon/blob/master/icons/vscode/vscode-original.svg"
+  },
+  "arduino": {
+    "source": "https://github.com/devicons/devicon/blob/master/icons/arduino/arduino-original.svg"
+  },
+  "gazebo": {
+    "source": "https://github.com/devicons/devicon/blob/master/icons/gazebo/gazebo-original.svg",
+    "note": "Original SVG artwork"
+  },
+  "rviz": {
+    "source": "https://index.ros.org/p/rviz/",
+    "note": "Compact wordmark recreated to match supplied reference"
+  },
+  "opencv": {
+    "source": "https://github.com/devicons/devicon/blob/master/icons/opencv/opencv-original.svg",
+    "note": "Original SVG artwork"
+  },
+  "pytorch": {
+    "source": "https://github.com/devicons/devicon/blob/master/icons/pytorch/pytorch-original.svg",
+    "note": "Original SVG artwork"
+  },
+  "tensorflow": {
+    "source": "https://github.com/devicons/devicon/blob/master/icons/tensorflow/tensorflow-original.svg",
+    "note": "Original SVG artwork"
+  },
+  "linux": {
+    "source": "https://github.com/devicons/devicon/blob/master/icons/linux/linux-original.svg"
+  },
+  "moveit2": {
+    "source": "https://moveit.ai/",
+    "note": "Reference-style SVG symbol matching user-provided badge image; not an official brand asset"
+  },
+  "nav2": {
+    "source": "https://nav2.org/",
+    "note": "Reference-style SVG symbol matching user-provided badge image; not an official brand asset"
+  },
+  "slam": {
+    "source": "",
+    "note": "Reference-style SVG symbol matching user-provided badge image; not an official brand asset"
+  }
+}

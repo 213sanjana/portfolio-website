@@ -114,7 +114,7 @@
       video: "Video/liftassist-demo1.mp4", poster: "images/liftassist-video-thumbnail.jpg", images: ["images/liftassist-1.jpg", "images/liftassist-2.PNG", "", "images/liftassist-3.jpg"], github: false, demo: "",
       report: "documents/LiftAssist_Report.pdf",
       award: {
-        title: "LiftAssist received the Best Project Award at Ignited Innovators of India",
+        title: "LiftAssist received the Overall Best Project Award at Ignited Innovators of India",
         program: "i2i Project Competition, hosted by COEP in association with EATON",
         certificate: "",
         certificateUrl: "documents/i2i_Sanjana_Certificate.pdf",
