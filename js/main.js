@@ -83,14 +83,14 @@
     rlNavigation: {
       title: "Reinforcement Learning-Based Robot Navigation",
       subtitle: "AUTONOMOUS ROBOTICS · REINFORCEMENT LEARNING · ROS 2",
-      overview: ["Developed a reinforcement learning-based navigation framework for a simulated Clearpath Jackal J100 mobile robot using ROS 2 Humble and Gazebo Fortress. The project explores learning-based navigation across discrete and continuous environments, integrating LiDAR-based perception, robot state information and motion control. A Proximal Policy Optimization (PPO) policy was integrated with the simulated Jackal to generate continuous linear and angular velocity commands for navigation across different simulated environments."],
+      overview: ["A robotics project focused on developing and evaluating reinforcement learning-based navigation for a simulated Clearpath Jackal J100 using ROS 2 Humble and Gazebo Fortress. GridWorld is used to develop PPO, DQN, Q-learning, behavioral cloning, and A*, then a PPO policy drives the Jackal from a 40-dimensional LiDAR and state observation with continuous linear and angular velocity commands."],
       features: [
-        { icon: "gear", text: "Multiple Reinforcement Learning Algorithms" },
-        { icon: "image", text: "40-Dimensional LiDAR Observation Interface" },
-        { icon: "gear", text: "ROS 2 and Gazebo integration" },
-        { icon: "phone", text: "Multi-Environment Navigation" },
-        { icon: "lock", text: "Motion control and safety" },
-        { icon: "gear", text: "Classical and learning-based path planning" }
+        { icon: "gear", text: "Multiple Reinforcement Learning Algorithms", description: "Q-Learning, DQN, Double DQN, behavioral cloning, PPO, and curriculum PPO, compared with A*." },
+        { icon: "image", text: "40-Dimensional LiDAR Observation Interface", description: "36 LiDAR sectors plus goal distance, heading, and velocity." },
+        { icon: "gear", text: "ROS 2 and Gazebo integration", description: "Jackal bringup and evaluation on ROS 2 Humble and Gazebo Fortress." },
+        { icon: "phone", text: "Multi-Environment Navigation", description: "Warehouse, obstacle, aisle, café, ground, and open Gazebo worlds." },
+        { icon: "lock", text: "Motion control and safety", description: "Collision detection, episode termination, and live-authorization before velocity commands." },
+        { icon: "gear", text: "Classical and learning-based path planning", description: "A* in GridWorld plus a separate Nav2 café demonstration." }
       ],
       tech: [],
       techGroups: [
