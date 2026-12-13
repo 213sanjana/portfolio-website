@@ -36,7 +36,7 @@ html[data-theme="dark"] { --bg: #0a1425; --panel: #101e33; --text: #edf2fa; --mu
 }
 body > footer { display: block; padding: 0; font-size: 16px; }
 body > footer h3 { font-family: Inter, sans-serif; font-size: 20px; letter-spacing: -.02em; line-height: 1.4; margin: 0; }
-body > footer .footer-tag { margin: 8px 0 0; font-size: 16px; color: #768391; }
+body > footer .footer-tag { margin: 2px 0 0; font-size: 12px; color: #768391; }
 .page-news-link { display: inline-block; color: var(--accent); font-size: 14px; margin: 12px 0 0 16px; }
 .page-carousel-stage { height: 320px; position: relative; overflow: hidden; isolation: isolate; }
 .development-gallery .page-carousel-stage { height: 260px; }
@@ -52,7 +52,7 @@ body > footer .footer-tag { margin: 8px 0 0; font-size: 16px; color: #768391; }
 .page-carousel .thumbnails .page-media-placeholder { font-size: 10px; line-height: 1.2; }
 .page-media-placeholder { font-size: 14px; color: var(--muted); text-align: center; }
 .page-carousel-status { display: block; text-align: center; color: var(--muted); font-size: 12px; margin-top: 8px; }
-@media(max-width:760px) { .page-carousel-stage { height: 270px; } .development-gallery .page-carousel-stage { height: 230px; } body > footer .footer-tag { font-size: 14px; } }
+@media(max-width:760px) { .page-carousel-stage { height: 270px; } .development-gallery .page-carousel-stage { height: 230px; } body > footer .footer-tag { font-size: 12px; } }
 
 /* Give the development description and outcome more room. */
 .development-section { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 48px; }
@@ -414,7 +414,8 @@ body > footer .footer-tag { margin: 8px 0 0; font-size: 16px; color: #768391; }
 .case-explorer #panel-development .explorer-process p { font-size: 17px; line-height: 1.4; }
 .case-explorer #panel-development .explorer-process .explorer-icon svg { width: 36px; height: 36px; }
 .case-explorer #panel-development .explorer-development { grid-template-columns: minmax(0, .9fr) minmax(0, 1fr); }
-.case-explorer #panel-development .explorer-development video { max-width: 520px; width: 100%; max-height: 290px; }
+.case-explorer #panel-development .explorer-development video,
+.case-explorer #panel-development .explorer-development figure > img { max-width: 520px; width: 100%; max-height: 290px; object-fit: contain; }
 @media(max-width:760px) {
   .case-explorer #panel-development .explorer-process { gap: 20px; }
   .case-explorer #panel-development .explorer-development { grid-template-columns: minmax(0, 1fr); }
@@ -648,6 +649,11 @@ body > footer .footer-tag { margin: 8px 0 0; font-size: 16px; color: #768391; }
   width: 100%; max-width: 580px; margin: 0; justify-self: end;
 }
 .case-explorer #panel-development .explorer-development video {
+  display: block; width: 100%; max-width: none; height: auto;
+  max-height: none; aspect-ratio: 16 / 9; border-radius: 15px;
+  border: 1px solid #879198; object-fit: contain;
+}
+.case-explorer #panel-development .explorer-development figure > img {
   display: block; width: 100%; max-width: none; height: auto;
   max-height: none; aspect-ratio: 16 / 9; border-radius: 15px;
   border: 1px solid #879198; object-fit: contain;

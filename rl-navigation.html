@@ -1,15 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Reinforcement Learning-Based Robot Navigation — Sanjana Gurav</title>
-<meta name="description" content="Reinforcement learning navigation for a simulated Clearpath Jackal J100 using ROS 2 Humble and Gazebo Fortress, with a GridWorld lab for PPO, DQN, Q-learning, and A*.">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css">
-<link rel="stylesheet" href="css/liftassist.css">
-<link rel="stylesheet" href="css/project-case-study.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reinforcement Learning Robot Navigation — Sanjana Gurav</title>
+  <meta name="description" content="A ROS 2 and Gazebo project exploring GridWorld reinforcement learning and PPO-based navigation for a Clearpath Jackal J100.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/liftassist.css">
+  <link rel="stylesheet" href="css/rl-project.css">
 </head>
-<body class="project-page">
+<body class="project-page rl-project-page">
   <header>
     <nav>
       <a class="logo" href="index.html#home"><span class="logo-mark"></span>Sanjana Gurav</a>
@@ -18,275 +19,124 @@
         <a href="index.html#about">About</a>
         <a href="index.html#projects">Projects</a>
         <a href="index.html#experience">Experience</a>
-        <a href="index.html#skills">Skills</a>
         <a href="index.html#education">Education</a>
+        <a href="index.html#skills">Skills</a>
       </div>
-      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to dark blue theme">Dark blue</button>
       <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
     </nav>
   </header>
-<main class="project-case-study">
-  <section class="hero wrap">
-    <div class="hero-heading">
-      <div class="hero-intro">
-        <div class="eyebrow">PROJECT CASE STUDY</div>
-        <h1>Reinforcement Learning-Based Robot Navigation</h1>
-        <div class="hero-copy">
-          <p class="lead">AUTONOMOUS ROBOTICS · REINFORCEMENT LEARNING · ROS 2</p>
-          <p>A robotics project focused on developing and evaluating reinforcement learning-based navigation for a simulated mobile robot using ROS 2 Humble, Gazebo Fortress, and a Clearpath Jackal J100. It combines LiDAR-based perception, robot motion control, reward design, and navigation evaluation across discrete and continuous environments.</p>
-          <a class="button" href="https://github.com/213sanjana/Reinforcement-Learning-Based-Robot-Navigation" target="_blank" rel="noopener">View on GitHub ↗</a>
-        </div>
-      </div>
-      <div class="hero-media case-existing-media">
-        <svg width="100%" height="100%" viewBox="0 0 300 260" style="max-height:280px" role="img" aria-label="Robot navigation concept showing a path around obstacles toward a goal">
-          <path d="M45 55H255V215H45z" fill="none" stroke="#CBD1D9"/>
-          <path d="M95 80h40v55H95zM170 145h45v40h-45z" fill="#EAF0FF" stroke="#CBD1D9"/>
-          <path d="M65 190L80 150L150 150L155 100L225 80" fill="none" stroke="#2D6BFF" stroke-width="2" stroke-dasharray="5 5"/>
-          <circle cx="65" cy="190" r="10" fill="#2D6BFF"/>
-          <circle cx="225" cy="80" r="10" fill="none" stroke="#0EA5B7" stroke-width="2"/>
-          <circle cx="225" cy="80" r="3" fill="#0EA5B7"/>
-        </svg>
-      </div>
-    </div>
-  </section>
 
-  <div class="case-explorer">
-    <div class="case-explorer-header">
-      <span class="case-explorer-brand">Robot Navigation</span>
-      <div class="case-section-nav" role="tablist" aria-label="Project sections">
-        <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button>
-        <button type="button" role="tab" id="tab-design" aria-controls="panel-design" aria-selected="false" tabindex="-1">System design</button>
-        <button type="button" role="tab" id="tab-development" aria-controls="panel-development" aria-selected="false" tabindex="-1">Development</button>
-      </div>
-    </div>
-
-    <section class="case-panel" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview" tabindex="0">
-      <div class="case-overview">
-        <div>
-          <div class="eyebrow">OVERVIEW</div>
-          <h2>Learning to navigate through interaction.</h2>
-          <p class="case-intro">The work explores how a policy can move a robot toward a goal from LiDAR and state observations, first in a discrete GridWorld and then on a simulated Jackal in Gazebo.</p>
-        </div>
-        <div class="case-existing-media">
-          <svg width="100%" height="100%" viewBox="0 0 300 260" style="max-height:280px" role="img" aria-label="Robot navigation concept showing a path around obstacles toward a goal">
-            <path d="M45 55H255V215H45z" fill="none" stroke="#CBD1D9"/>
-            <path d="M95 80h40v55H95zM170 145h45v40h-45z" fill="#EAF0FF" stroke="#CBD1D9"/>
-            <path d="M65 190L80 150L150 150L155 100L225 80" fill="none" stroke="#2D6BFF" stroke-width="2" stroke-dasharray="5 5"/>
-            <circle cx="65" cy="190" r="10" fill="#2D6BFF"/>
-            <circle cx="225" cy="80" r="10" fill="none" stroke="#0EA5B7" stroke-width="2"/>
-            <circle cx="225" cy="80" r="3" fill="#0EA5B7"/>
-          </svg>
-        </div>
-      </div>
-      <div class="rl-track-grid">
-        <article>
-          <span class="number">GridWorld</span>
-          <h3>Discrete algorithm lab</h3>
-          <p>A controlled environment for developing and evaluating reinforcement learning and classical path-planning methods, with configurable obstacle layouts and goal-directed tasks.</p>
-        </article>
-        <article>
-          <span class="number">Jackal simulation</span>
-          <h3>Continuous robot navigation</h3>
-          <p>A ROS 2 and Gazebo Fortress environment where a trained PPO policy drives a Clearpath Jackal J100 with continuous linear and angular velocity commands.</p>
-        </article>
-      </div>
-      <div class="feature-grid">
-        <article>
-          <span class="number">01</span>
-          <h3>Multiple RL algorithms</h3>
-          <p>Q-Learning, DQN, Double DQN, behavioral cloning, PPO, and curriculum-based PPO, compared with A* path planning.</p>
-        </article>
-        <article>
-          <span class="number">02</span>
-          <h3>40-dimensional observation</h3>
-          <p>36 LiDAR sectors plus robot state: goal distance, goal heading, and velocity, forming the Jackal policy interface.</p>
-        </article>
-        <article>
-          <span class="number">03</span>
-          <h3>ROS 2 and Gazebo</h3>
-          <p>Jackal bringup, custom worlds, and evaluation scripts on ROS 2 Humble and Gazebo Fortress.</p>
-        </article>
-        <article>
-          <span class="number">04</span>
-          <h3>Multi-environment navigation</h3>
-          <p>Industrial warehouse, small warehouse, obstacle course, aisle hall, café, ground, and open worlds.</p>
-        </article>
-        <article>
-          <span class="number">05</span>
-          <h3>Motion control and safety</h3>
-          <p>Collision detection, episode termination, and live-authorization checks before sending velocity commands.</p>
-        </article>
-        <article>
-          <span class="number">06</span>
-          <h3>Classical and learned planning</h3>
-          <p>A* in GridWorld alongside learned policies, plus a separate Nav2 café demonstration using a SLAM Toolbox map.</p>
-        </article>
-      </div>
-      <div class="overview-facts rl-overview-facts">
-        <div>
-          <div>
-            <h3>Platform</h3>
-            <p>ROS 2 Humble · Gazebo Fortress · Ubuntu 22.04</p>
+  <main class="rl-page">
+    <section class="rl-hero rl-wrap" aria-labelledby="project-title">
+      <div class="rl-breadcrumb"><a href="index.html#projects">Projects</a><span>/</span><span>Robotics</span><span>/</span><span>Reinforcement learning</span></div>
+      <div class="rl-hero-grid">
+        <div class="rl-hero-copy">
+          <span class="rl-pill">Robot learning · Simulation · Autonomy</span>
+          <h1 id="project-title">Reinforcement Learning-Based Robot Navigation</h1>
+          <p class="rl-lead">Training and evaluating learning-based navigation for a Clearpath Jackal J100 in ROS 2 and Gazebo.</p>
+          <div class="rl-hero-actions">
+            <a class="rl-button rl-button-primary" href="https://github.com/213sanjana/Reinforcement-Learning-Based-Robot-Navigation" target="_blank" rel="noopener noreferrer">View source code <span aria-hidden="true">↗</span></a>
+            <a class="rl-button rl-button-outline" href="#simulations"><span aria-hidden="true">▶</span> Watch demos <span aria-hidden="true">↓</span></a>
           </div>
-        </div>
-        <div>
-          <div>
-            <h3>Robot</h3>
-            <p>Clearpath Jackal J100</p>
-          </div>
-        </div>
-        <div>
-          <div>
-            <h3>Primary algorithm</h3>
-            <p>Proximal Policy Optimization (PPO)</p>
-          </div>
-        </div>
-        <div>
-          <div>
-            <h3>Perception</h3>
-            <p>LiDAR and odometry</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="case-panel" id="panel-design" role="tabpanel" aria-labelledby="tab-design" tabindex="0" hidden>
-      <h2>System Design</h2>
-      <p class="system-design-intro">Two stacks share the same navigation question: given a state, choose an action that reaches the goal without colliding.</p>
-      <div class="case-design">
-        <div>
-          <h3 class="case-components-heading">Jackal observation and control</h3>
-          <p>The Jackal navigation interface uses a 40-dimensional observation. The PPO policy outputs continuous linear and angular velocity for the simulated robot.</p>
-          <ul class="rl-detail-list">
-            <li><strong>36 LiDAR sectors</strong> for local obstacle geometry.</li>
-            <li><strong>Goal distance and heading</strong> relative to the robot.</li>
-            <li><strong>Velocity</strong> as part of the current robot state.</li>
-            <li><strong>Actions:</strong> linear and angular velocity commands.</li>
-            <li><strong>Safety:</strong> collision detection, episode termination, and motion authorization before live control.</li>
+          <ul class="rl-tech-pills" aria-label="Project technologies">
+            <li>ROS 2 Humble</li><li>Gazebo Fortress</li><li>PyTorch</li><li>PPO</li>
           </ul>
         </div>
-        <div>
-          <h3 class="case-components-heading">Key components</h3>
-          <ol class="case-components">
-            <li>
-              <h3>RL agents and training</h3>
-              <p>Python agents for Q-Learning, DQN, Double DQN, PPO, curriculum PPO, and behavioral cloning, trained with PyTorch, Stable-Baselines3, and Gymnasium.</p>
-            </li>
-            <li>
-              <h3>GridWorld environment</h3>
-              <p>Discrete maps with configurable obstacles, goal-directed tasks, reward shaping, and evaluation against A*.</p>
-            </li>
-            <li>
-              <h3>Jackal ROS 2 workspace</h3>
-              <p><code>jackal_rl_ws</code> packages for bringup, navigation, actor simulation, and Clearpath integration.</p>
-            </li>
-            <li>
-              <h3>Gazebo worlds</h3>
-              <p>Industrial warehouse, small warehouse, obstacle course, aisle hall, house/café, ground, and open demo worlds.</p>
-            </li>
-            <li>
-              <h3>Evaluation and artifacts</h3>
-              <p>Environment-specific evaluation scripts, PPO checkpoints, and experiment records retained under <code>artifacts/</code>.</p>
-            </li>
-            <li>
-              <h3>Nav2 baseline</h3>
-              <p>A separate point-to-point café run using Nav2 and a SLAM Toolbox map, independent of the PPO policy.</p>
-            </li>
-          </ol>
-        </div>
+        <figure class="rl-hero-visual">
+          <img src="images/rl-navigation-scene.svg" alt="Illustration of a Clearpath-style mobile robot following a LiDAR-guided path through a warehouse">
+          <figcaption><span>Jackal robot simulation</span><span>Gazebo Fortress</span></figcaption>
+          <a class="rl-visual-play" href="#simulations" aria-label="Go to robot navigation demos">▶</a>
+        </figure>
       </div>
-      <h3 class="case-technologies-heading">Technologies</h3>
-      <div class="case-tech-groups">
-        <article>
-          <h3>Programming &amp; ML</h3>
-          <div class="chips"><span>Python</span><span>PyTorch</span><span>Stable-Baselines3</span><span>Gymnasium</span></div>
+
+      <div class="rl-metrics" aria-label="Project highlights">
+        <article><span class="rl-metric-icon" aria-hidden="true">◎</span><div><strong>40-D</strong><span>Observation space</span></div></article>
+        <article><span class="rl-metric-icon" aria-hidden="true">◉</span><div><strong>36</strong><span>LiDAR sectors</span></div></article>
+        <article><span class="rl-metric-icon" aria-hidden="true">⚑</span><div><strong>14</strong><span>Warehouse checkpoints</span></div></article>
+      </div>
+    </section>
+
+    <section class="rl-section rl-wrap" aria-labelledby="environments-title">
+      <div class="rl-section-heading"><span class="rl-heading-mark" aria-hidden="true"></span><p class="rl-kicker">THE NAVIGATION TASK</p><h2 id="environments-title">Two environments. One navigation challenge.</h2></div>
+      <div class="rl-environments">
+        <article class="rl-environment-card">
+          <div class="rl-env-visual rl-gridworld-visual" role="img" aria-label="Grid map showing a path from a start point around obstacles to a goal">
+            <svg viewBox="0 0 420 270" aria-hidden="true">
+              <rect width="420" height="270" rx="14" fill="#151b21"/>
+              <g stroke="#39434c" stroke-width="1">
+                <path d="M30 24v222M75 24v222M120 24v222M165 24v222M210 24v222M255 24v222M300 24v222M345 24v222M390 24v222M30 24h360M30 69h360M30 114h360M30 159h360M30 204h360M30 246h360"/>
+              </g>
+              <g fill="#34404a"><rect x="76" y="70" width="43" height="43" rx="4"/><rect x="166" y="25" width="43" height="43" rx="4"/><rect x="211" y="70" width="43" height="43" rx="4"/><rect x="256" y="115" width="43" height="43" rx="4"/><rect x="121" y="160" width="43" height="43" rx="4"/><rect x="301" y="205" width="43" height="40" rx="4"/></g>
+              <path d="M53 226H98V136H188V91H323V46H367" fill="none" stroke="#27bef5" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="53" cy="226" r="11" fill="#64d894"/><path d="m367 31 12 22h-24z" fill="#ff775f"/>
+            </svg>
+            <span class="rl-visual-label">GridWorld</span>
+          </div>
+          <div class="rl-env-copy"><span class="rl-step-label">01 / GRIDWORLD LAB</span><h3>Discrete algorithm development and benchmarking.</h3><p>Configurable obstacle layouts and goal-directed tasks provide a controlled space to compare learning and classical planning.</p><div class="rl-chip-list"><span>Q-Learning</span><span>DQN</span><span>Double DQN</span><span>A*</span></div></div>
         </article>
-        <article>
-          <h3>Robotics &amp; Simulation</h3>
-          <div class="chips"><span>ROS 2 Humble</span><span>Gazebo Fortress</span><span>Clearpath Jackal J100</span><span>RViz</span><span>Nav2</span></div>
-        </article>
-        <article>
-          <h3>Algorithms</h3>
-          <div class="chips"><span>PPO</span><span>DQN</span><span>Double DQN</span><span>Q-Learning</span><span>Behavioral cloning</span><span>A*</span></div>
-        </article>
-        <article>
-          <h3>Perception</h3>
-          <div class="chips"><span>LiDAR</span><span>Odometry</span><span>SLAM Toolbox</span></div>
+        <article class="rl-environment-card">
+          <div class="rl-env-visual rl-jackal-visual" role="img" aria-label="Mobile robot in a simulated warehouse with LiDAR scan rings and route markers">
+            <img src="images/rl-navigation-scene.svg" alt="" loading="lazy">
+            <span class="rl-visual-label">Jackal simulation</span>
+          </div>
+          <div class="rl-env-copy"><span class="rl-step-label">02 / JACKAL SIMULATION</span><h3>Continuous robot control using a trained PPO policy.</h3><p>LiDAR and robot state feed a policy that predicts continuous linear and angular velocity commands.</p><div class="rl-chip-list"><span>LiDAR</span><span>PPO</span><span>ROS 2</span></div></div>
         </article>
       </div>
     </section>
 
-    <section class="case-panel" id="panel-development" role="tabpanel" aria-labelledby="tab-development" tabindex="0" hidden>
-      <h2>Development</h2>
-      <div class="case-development">
-        <div class="case-development-copy">
-          <p>GridWorld was used to implement and test algorithms before transferring a PPO policy onto the Jackal in Gazebo. Training, evaluation, curriculum learning, and imitation-learning modules live alongside a ROS 2 workspace and per-world launch/evaluation scripts.</p>
-          <div class="flow-line">LiDAR + state <span class="arrow">→</span> 40-D observation <span class="arrow">→</span> PPO policy <span class="arrow">→</span> v, ω commands <span class="arrow">→</span> Gazebo Jackal</div>
+    <section class="rl-section rl-wrap" id="simulations" aria-labelledby="simulations-title">
+      <div class="rl-section-heading"><span class="rl-heading-mark" aria-hidden="true"></span><p class="rl-kicker">PROJECT PREVIEW</p><h2 id="simulations-title">Navigation in simulation.</h2><p class="rl-section-intro">Recorded runs show the simulated Jackal navigating different worlds. Videos load when you press play.</p></div>
+      <div class="rl-demo-grid">
+        <figure class="rl-demo-card rl-demo-featured"><video controls playsinline preload="none" aria-label="Industrial warehouse PPO navigation demonstration"><source src="https://raw.githubusercontent.com/213sanjana/Reinforcement-Learning-Based-Robot-Navigation/main/videos/industrial_warehouse_demo.mp4" type="video/mp4">Your browser does not support embedded video.</video><figcaption><span class="rl-demo-icon" aria-hidden="true">⌂</span><span>Industrial warehouse<small>PPO · 14 checkpoint route</small></span></figcaption></figure>
+        <figure class="rl-demo-card"><video controls playsinline preload="none" aria-label="Small warehouse navigation demonstration"><source src="https://raw.githubusercontent.com/213sanjana/Reinforcement-Learning-Based-Robot-Navigation/main/videos/small_warehouse_demo.mp4" type="video/mp4">Your browser does not support embedded video.</video><figcaption><span class="rl-demo-icon" aria-hidden="true">⬡</span><span>Small warehouse</span></figcaption></figure>
+        <figure class="rl-demo-card"><video controls playsinline preload="none" aria-label="Café environment navigation demonstration"><source src="https://raw.githubusercontent.com/213sanjana/Reinforcement-Learning-Based-Robot-Navigation/main/videos/cafe_navigation_demo.mp4" type="video/mp4">Your browser does not support embedded video.</video><figcaption><span class="rl-demo-icon" aria-hidden="true">☕</span><span>Café environment<small>LiDAR roaming</small></span></figcaption></figure>
+      </div>
+      <details class="rl-more-demos"><summary>Explore all environments</summary>
+        <div class="rl-demo-grid rl-demo-more-grid">
+          <figure class="rl-demo-card"><video controls playsinline preload="none" aria-label="Obstacle course navigation demonstration"><source src="https://raw.githubusercontent.com/213sanjana/Reinforcement-Learning-Based-Robot-Navigation/main/videos/obstacle_course_demo.mp4" type="video/mp4">Your browser does not support embedded video.</video><figcaption>Obstacle course</figcaption></figure>
+          <figure class="rl-demo-card"><video controls playsinline preload="none" aria-label="Large aisle hall navigation demonstration"><source src="https://raw.githubusercontent.com/213sanjana/Reinforcement-Learning-Based-Robot-Navigation/main/videos/aisle_warehouse_demo.mp4" type="video/mp4">Your browser does not support embedded video.</video><figcaption>Large aisle hall</figcaption></figure>
+          <figure class="rl-demo-card"><video controls playsinline preload="none" aria-label="Ground environment navigation demonstration"><source src="https://raw.githubusercontent.com/213sanjana/Reinforcement-Learning-Based-Robot-Navigation/main/videos/ground_demo.mp4" type="video/mp4">Your browser does not support embedded video.</video><figcaption>Ground environment <small>LiDAR roaming</small></figcaption></figure>
+          <figure class="rl-demo-card"><video controls playsinline preload="none" aria-label="Open environment navigation demonstration"><source src="https://raw.githubusercontent.com/213sanjana/Reinforcement-Learning-Based-Robot-Navigation/main/videos/open_environment_demo.mp4" type="video/mp4">Your browser does not support embedded video.</video><figcaption>Open environment <small>LiDAR roaming</small></figcaption></figure>
+          <figure class="rl-demo-card"><video controls playsinline preload="none" aria-label="Separate Nav2 café point-to-point navigation demonstration"><source src="https://raw.githubusercontent.com/213sanjana/Reinforcement-Learning-Based-Robot-Navigation/main/videos/nav2_cafe_demo.mp4" type="video/mp4">Your browser does not support embedded video.</video><figcaption>Nav2 café <small>Separate point-to-point demo</small></figcaption></figure>
         </div>
-        <div class="case-existing-media">
-          <svg width="100%" height="100%" viewBox="0 0 300 260" style="max-height:280px" role="img" aria-label="Robot navigation concept showing a path around obstacles toward a goal">
-            <path d="M45 55H255V215H45z" fill="none" stroke="#CBD1D9"/>
-            <path d="M95 80h40v55H95zM170 145h45v40h-45z" fill="#EAF0FF" stroke="#CBD1D9"/>
-            <path d="M65 190L80 150L150 150L155 100L225 80" fill="none" stroke="#2D6BFF" stroke-width="2" stroke-dasharray="5 5"/>
-            <circle cx="65" cy="190" r="10" fill="#2D6BFF"/>
-            <circle cx="225" cy="80" r="10" fill="none" stroke="#0EA5B7" stroke-width="2"/>
-            <circle cx="225" cy="80" r="3" fill="#0EA5B7"/>
-          </svg>
-        </div>
-      </div>
-
-      <h3 class="case-technologies-heading">GridWorld algorithms</h3>
-      <p>Implemented approaches include Q-Learning, Deep Q-Network (DQN), Double DQN, behavioral cloning, PPO, curriculum-based PPO, and A* path planning. Automated tests cover GridWorld, A*, reward shaping, and Q-learning without requiring Gazebo.</p>
-
-      <h3 class="case-technologies-heading">Jackal environments</h3>
-      <p>The industrial warehouse demonstration follows a predefined 14-checkpoint route with a PPO checkpoint. Café, ground, and open-world runs use LiDAR-based roaming rather than that checkpoint task. Nav2 café navigation is a separate SLAM Toolbox map demo and must not run at the same time as the PPO velocity publisher.</p>
-      <div class="rl-env-grid">
-        <article>
-          <h3>Industrial warehouse</h3>
-          <p>PPO checkpoint route with 14 waypoints.</p>
-        </article>
-        <article>
-          <h3>Small warehouse</h3>
-          <p>Same policy in a tighter warehouse layout.</p>
-        </article>
-        <article>
-          <h3>Obstacle course</h3>
-          <p>Cluttered warehouse world for collision-aware motion.</p>
-        </article>
-        <article>
-          <h3>Large aisle hall</h3>
-          <p>Long aisles that stress heading and corridor following.</p>
-        </article>
-        <article>
-          <h3>Café / house</h3>
-          <p>Indoor furniture layout; also used for Nav2 point-to-point.</p>
-        </article>
-        <article>
-          <h3>Ground and open</h3>
-          <p>LiDAR roaming in sparse outdoor-style worlds.</p>
-        </article>
-      </div>
-
-      <div class="explorer-final-outcome">
-        <h4>Repository</h4>
-        <p>Source, configs, evaluation scripts, and experiment records: <a class="text-link" href="https://github.com/213sanjana/Reinforcement-Learning-Based-Robot-Navigation" target="_blank" rel="noopener">github.com/213sanjana/Reinforcement-Learning-Based-Robot-Navigation</a></p>
-      </div>
+      </details>
     </section>
-  </div>
-</main>
+
+    <section class="rl-section rl-wrap" aria-labelledby="system-title">
+      <div class="rl-section-heading"><span class="rl-heading-mark" aria-hidden="true"></span><p class="rl-kicker">HOW IT WORKS</p><h2 id="system-title">From observations to motion.</h2></div>
+      <div class="rl-system-grid">
+        <article class="rl-system-card"><span class="rl-system-index">01</span><h3>Perceive</h3><p>36 LiDAR sectors describe nearby obstacles. Goal distance, goal heading, and robot velocity complete the 40-dimensional Jackal observation.</p></article>
+        <article class="rl-system-card"><span class="rl-system-index">02</span><h3>Decide</h3><p>The PPO policy maps the observation to continuous actions. GridWorld supports comparison with Q-Learning, DQN, Double DQN, behavioral cloning, curriculum PPO, and A*.</p></article>
+        <article class="rl-system-card"><span class="rl-system-index">03</span><h3>Navigate</h3><p>Linear and angular velocity commands move the simulated Jackal. Collision detection, episode termination, and motion authorization support safe evaluation.</p></article>
+      </div>
+      <div class="rl-specs">
+        <div><span>Robot</span><strong>Clearpath Jackal J100</strong></div>
+        <div><span>Simulation</span><strong>ROS 2 Humble · Gazebo Fortress</strong></div>
+        <div><span>Test environment</span><strong>Ubuntu 22.04 · Python 3.10</strong></div>
+        <div><span>Frameworks</span><strong>PyTorch · Stable-Baselines3 · Gymnasium</strong></div>
+      </div>
+      <p class="rl-nav2-note"><strong>Separate baseline:</strong> The café Nav2 demonstration uses a SLAM Toolbox map and runs independently of the PPO policy.</p>
+    </section>
+
+  </main>
+
   <footer id="contact">
     <div class="footer-inner">
-      <div>
-        <h3>Sanjana Gurav</h3>
-        <p class="footer-tag">AI &amp; Data Science Engineer · Aspiring Robotics Engineer</p>
-      </div>
-      <div class="footer-social">
-        <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="mailto:sanjana@example.com">Email</a>
+      <div><h3>Sanjana Gurav</h3><p class="footer-tag">AI &amp; Data Science Engineer · Aspiring Robotics Engineer</p></div>
+      <div class="footer-social" aria-label="Social links">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.63 1.22 3.27.93.1-.72.39-1.22.71-1.5-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.12-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.29-2.62 5.23-5.11 5.51.4.35.76 1.02.76 2.06v3.08c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.34H4.96V9.02h2.97v9.32ZM6.45 7.75a1.72 1.72 0 1 1 0-3.44 1.72 1.72 0 0 1 0 3.44Zm11.89 10.59h-2.97v-4.53c0-1.08-.02-2.48-1.51-2.48-1.51 0-1.74 1.18-1.74 2.4v4.61H9.15V9.02h2.85v1.27h.04c.4-.75 1.37-1.54 2.82-1.54 3.02 0 3.58 1.99 3.58 4.58v5.01Z"/></svg>
+        </a>
+        <a href="mailto:sanjana@example.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        </a>
       </div>
       <div class="footer-copy">© 2026 Sanjana Gurav</div>
     </div>
   </footer>
-<script src="js/project-case-study.js"></script>
-</body></html>
+  <script src="js/project-case-study.js"></script>
+</body>
+</html>

@@ -2,14 +2,16 @@
   const themeToggle = document.getElementById('themeToggle');
   function setTheme(theme) {
     document.documentElement.dataset.theme = theme;
-    themeToggle.textContent = theme === 'dark' ? 'Light' : 'Dark blue';
-    themeToggle.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark blue theme');
+    if (themeToggle) {
+      themeToggle.textContent = theme === 'dark' ? 'Light' : 'Dark blue';
+      themeToggle.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark blue theme');
+    }
     try { localStorage.setItem('portfolio-theme', theme); } catch (_) {}
   }
   let savedTheme = 'light';
   try { savedTheme = localStorage.getItem('portfolio-theme') || 'light'; } catch (_) {}
   setTheme(savedTheme === 'dark' ? 'dark' : 'light');
-  themeToggle.addEventListener('click', () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'));
+  if (themeToggle) themeToggle.addEventListener('click', () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'));
   const navToggle = document.getElementById('navToggle'), navLinks = document.getElementById('navLinks');
   function setNav(open) { navLinks.classList.toggle('open', open); navToggle.setAttribute('aria-expanded', String(open)); }
   navToggle.addEventListener('click', () => setNav(navToggle.getAttribute('aria-expanded') !== 'true'));
@@ -53,7 +55,7 @@
   const developmentStatus = developmentVideos.querySelector('.development-video-status');
   let developmentIndex = 0;
   function changeDevelopmentVideo(direction) {
-    developmentSlides[developmentIndex].querySelector('video').pause();
+    developmentSlides[developmentIndex].querySelector('video')?.pause();
     developmentIndex = (developmentIndex + direction + developmentSlides.length) % developmentSlides.length;
     developmentSlides.forEach((slide, index) => { slide.hidden = index !== developmentIndex; });
     developmentStatus.textContent = `${developmentIndex + 1} / ${developmentSlides.length}`;
