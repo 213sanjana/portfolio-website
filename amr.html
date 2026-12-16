@@ -45,30 +45,8 @@
           </ul>
         </div>
         <figure class="rl-hero-visual amr-hero-visual">
-          <svg viewBox="0 0 720 470" role="img" aria-label="Illustrated autonomous mobile robot with a planned route and sensor field">
-            <defs>
-              <pattern id="amr-grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#30383f" stroke-width="1" opacity=".48"/></pattern>
-              <radialGradient id="amr-glow"><stop stop-color="#27bef5" stop-opacity=".25"/><stop offset="1" stop-color="#27bef5" stop-opacity="0"/></radialGradient>
-            </defs>
-            <rect width="720" height="470" fill="#191e23"/><rect width="720" height="470" fill="url(#amr-grid)"/>
-            <circle cx="370" cy="242" r="212" fill="url(#amr-glow)"/>
-            <path d="M104 366h118V282h119V177h128V102h139" fill="none" stroke="#27bef5" stroke-width="5" stroke-dasharray="10 10" stroke-linecap="round"/>
-            <circle cx="104" cy="366" r="10" fill="#9bdd7a"/><path d="m612 86 16 28h-32z" fill="#9bdd7a"/>
-            <g transform="translate(360 248) rotate(-11)">
-              <ellipse cx="0" cy="70" rx="125" ry="25" fill="#070a08" opacity=".55"/>
-              <rect x="-115" y="-52" width="28" height="94" rx="10" fill="#101512" stroke="#76838d" stroke-width="3"/>
-              <rect x="87" y="-52" width="28" height="94" rx="10" fill="#101512" stroke="#76838d" stroke-width="3"/>
-              <rect x="-92" y="-70" width="184" height="125" rx="24" fill="#2186b8" stroke="#8ce0ff" stroke-width="3"/>
-              <rect x="-70" y="-49" width="140" height="82" rx="17" fill="#252d34" stroke="#76838d" stroke-width="2"/>
-              <rect x="-38" y="-77" width="76" height="23" rx="9" fill="#55cafa"/>
-              <circle cx="0" cy="-66" r="8" fill="#19231e"/><circle cx="0" cy="-66" r="3" fill="#a4e4b0"/>
-              <path d="M-61 14h122" stroke="#a1adb7" stroke-width="3"/><circle cx="-57" cy="16" r="7" fill="#a4e4b0"/><circle cx="57" cy="16" r="7" fill="#a4e4b0"/>
-            </g>
-            <g fill="none" stroke="#a4e4b0" opacity=".65"><path d="M250 185a122 122 0 0 1 220 0"/><path d="M220 164a160 160 0 0 1 280 0"/><path d="M190 143a198 198 0 0 1 340 0"/></g>
-            <text x="38" y="42" fill="#c8d1d8" font-family="Inter, sans-serif" font-size="13" letter-spacing="2">MOBILE ROBOT SYSTEM</text>
-            <text x="536" y="420" fill="#27bef5" font-family="JetBrains Mono, monospace" font-size="12">ROUTE / NAV2</text>
-          </svg>
-          <figcaption><span>AMR development concept</span><span>CAD · ROS 2 · Navigation</span></figcaption>
+          <img src="images/AMR.jpeg" alt="Autonomous mobile robot prototype with its sensor and drive system">
+          <figcaption><span>AMR robot prototype</span><span>CAD · ROS 2 · Navigation</span></figcaption>
         </figure>
       </div>
       <div class="rl-metrics amr-metrics" aria-label="Project tools and technologies">
@@ -103,12 +81,14 @@
       <div class="amr-feature-layout">
         <div class="amr-feature-intro"><p class="rl-kicker">02 / PROJECT CAPABILITIES</p><h2 id="capabilities-title">From robot modelling to autonomous docking.</h2><p class="rl-section-intro">Core development areas covered across the AMR workflow.</p></div>
         <div class="rl-demo-grid amr-capability-grid">
-          <figure class="rl-demo-card"><video controls playsinline preload="none" aria-label="Robot CAD design video slot"></video><figcaption><span class="rl-demo-icon" aria-hidden="true">01</span><span>Robot CAD Design<small>Fusion 360 mechanical design</small></span></figcaption></figure>
-          <figure class="rl-demo-card"><video controls playsinline preload="none" aria-label="Robot visualization video slot"></video><figcaption><span class="rl-demo-icon" aria-hidden="true">02</span><span>Robot Visualization<small>ROS 2 · RViz</small></span></figcaption></figure>
+          <figure class="rl-demo-card"><video controls playsinline preload="metadata" poster="images/AMR_CAD_Burst_Poster.jpg" aria-label="Robot CAD design video"><source src="Video/AMR_CAD_Burst_H264.mp4" type="video/mp4"></video><figcaption><span class="rl-demo-icon" aria-hidden="true">01</span><span>Robot CAD Design<small>Fusion 360 mechanical design</small></span></figcaption></figure>
+          <figure class="rl-demo-card"><video controls playsinline preload="metadata" poster="images/AMR_Model_RViz_Poster.jpg" aria-label="Robot visualization in RViz"><source src="Video/AMR_Model_RViz_H264.mp4" type="video/mp4"></video><figcaption><span class="rl-demo-icon" aria-hidden="true">02</span><span>Robot Visualization<small>URDF &amp; TF inspection · ROS 2 · RViz</small></span></figcaption></figure>
+          <!-- SLAM Mapping card temporarily hidden.
           <figure class="rl-demo-card"><video controls playsinline preload="none" aria-label="SLAM mapping video slot"></video><figcaption><span class="rl-demo-icon" aria-hidden="true">03</span><span>SLAM Mapping<small>Environment mapping · localization</small></span></figcaption></figure>
-          <figure class="rl-demo-card"><video controls playsinline preload="none" aria-label="Autonomous navigation video slot"></video><figcaption><span class="rl-demo-icon" aria-hidden="true">04</span><span>Autonomous Navigation<small>Path planning · Nav2</small></span></figcaption></figure>
-          <figure class="rl-demo-card"><video controls playsinline preload="none" aria-label="Computer vision video slot"></video><figcaption><span class="rl-demo-icon" aria-hidden="true">05</span><span>Computer Vision<small>OpenCV image processing</small></span></figcaption></figure>
-          <figure class="rl-demo-card"><video controls playsinline preload="none" aria-label="Autonomous docking video slot"></video><figcaption><span class="rl-demo-icon" aria-hidden="true">06</span><span>Autonomous Docking<small>Automated docking functionality</small></span></figcaption></figure>
+          -->
+          <figure class="rl-demo-card"><video controls playsinline preload="metadata" poster="images/AMR_Autonomous_Navigation_Poster.jpg" aria-label="LiDAR obstacle avoidance demonstration"><source src="Video/AMR_Autonomous_Navigation_H264.mp4" type="video/mp4"></video><figcaption><span class="rl-demo-icon" aria-hidden="true">03</span><span>LiDAR Obstacle Avoidance<small>2D laser scanning · Gazebo simulation</small></span></figcaption></figure>
+          <figure class="rl-demo-card"><video controls playsinline preload="metadata" poster="images/MazeSolver_QR_Poster.jpg" aria-label="Vision-based QR code detection demonstration"><source src="Video/MazeSolver_QR.mp4" type="video/mp4"></video><figcaption><span class="rl-demo-icon" aria-hidden="true">04</span><span>Vision-Based Control<small>QR code detection · OpenCV</small></span></figcaption></figure>
+          <figure class="rl-demo-card"><video controls playsinline preload="metadata" poster="images/AMR_Docking_Poster.jpg" aria-label="Autonomous docking demonstration"><source src="Video/AMR_Docking_H264.mp4" type="video/mp4"></video><figcaption><span class="rl-demo-icon" aria-hidden="true">05</span><span>Autonomous Docking<small>Vision-assisted precision docking</small></span></figcaption></figure>
         </div>
       </div>
     </section>

@@ -25,7 +25,7 @@ body.amr-project-page > header .nav-links a:hover { color: var(--rl-accent); }
 .amr-feature-layout .amr-stack-grid { align-content: start; }
 .amr-page .rl-pill { border-color: color-mix(in srgb, var(--rl-accent) 38%, var(--rl-line)); }
 .amr-page .rl-hero-visual { width: 88%; max-width: 600px; justify-self: end; border-color: var(--rl-line); background: var(--rl-panel); }
-.amr-hero-visual > svg { display: block; width: 100%; aspect-ratio: 1.52; }
+.amr-hero-visual > img { aspect-ratio: 1.15; object-fit: contain; }
 .amr-page .rl-metrics { background: var(--rl-panel); }
 .amr-page .rl-metrics.amr-metrics { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .amr-page .amr-metrics article { gap: 12px; padding-inline: 12px; }
